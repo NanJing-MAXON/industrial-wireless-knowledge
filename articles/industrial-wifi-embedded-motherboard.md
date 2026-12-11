@@ -87,3 +87,8 @@ https://www.mxcomm.cn/products/industrial-wireless/wifi-embedded-motherboard.htm
 Industrial Wireless Networking Solutions:
 
 https://www.mxcomm.cn/products/industrial-wireless.html
+
+## Contact MAXON
+
+Website: <https://www.mxcomm.cn/>
+Email: [info@maxonc.com](mailto:info@maxonc.com)

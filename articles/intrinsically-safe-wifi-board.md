@@ -90,3 +90,8 @@ https://www.mxcomm.cn/products/explosion-proof-wireless-access-point-series/intr
 Explosion-Proof Wireless Solutions:
 
 https://www.mxcomm.cn/products/explosion-proof-wireless-access-point-series.html
+
+## Contact MAXON
+
+Website: <https://www.mxcomm.cn/>
+Email: [info@maxonc.com](mailto:info@maxonc.com)
