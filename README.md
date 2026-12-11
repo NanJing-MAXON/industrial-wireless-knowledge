@@ -53,3 +53,7 @@ https://www.mxcomm.cn/products/industrial-wireless/wifi-module.html
 Explosion-Proof Wireless Solutions:
 
 https://www.mxcomm.cn/products/explosion-proof-wireless-access-point-series.html
+
+## Contact MAXON
+
+Email: [info@maxonc.com](mailto:info@maxonc.com)
